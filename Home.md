@@ -1,1 +1,1 @@
-[Why Are Great Quality Javascript Developers Hard To Find?](https://www.cuelogic.com/blog/why-are-great-quality-javascript-developers-hard-to-find)
+[Why Are Great Quality Javascript Developers Hard To Find? - Cuelogic](https://www.cuelogic.com/blog/why-are-great-quality-javascript-developers-hard-to-find)
